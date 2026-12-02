@@ -1,4 +1,4 @@
-<img width="416" height="1016" alt="image" src="https://github.com/user-attachments/assets/fea477ff-7c2a-4858-8304-1e62cfa02a93" /># Трубицин Тимофей, ЛА4
+# Трубицин Тимофей, ЛА4
 
 # Лабораторная работа №5
 
@@ -52,20 +52,32 @@
 7. Для массового удаления использовать метод `DeleteFilmsByCountryAndYear`. Отфильтровать режиссеров по стране и удалить все их фильмы за указанный год
 
 ### Тестирование
+<img width="412" height="735" alt="image" src="https://github.com/user-attachments/assets/79dd6d38-a047-4c28-ae8b-94294984feca" />
+
 <img width="738" height="1015" alt="image" src="https://github.com/user-attachments/assets/29bf2a68-474b-4ea6-ab96-5477d1af99bc" />
+
 <img width="416" height="1016" alt="image" src="https://github.com/user-attachments/assets/2e0e1b1d-8768-4658-982b-b769085732bf" />
+
 <img width="373" height="1012" alt="image" src="https://github.com/user-attachments/assets/6568c9f2-f27f-49ba-a384-c5d2f5433b37" />
+
 <img width="316" height="439" alt="image" src="https://github.com/user-attachments/assets/ac25c3c1-5224-4e9f-882a-8f5995a048dd" />
 
 <img width="365" height="632" alt="image" src="https://github.com/user-attachments/assets/9f36d37b-2b4a-4a61-873a-07429888e2f3" />
+
 <img width="359" height="356" alt="image" src="https://github.com/user-attachments/assets/794a8d75-fb83-4415-8b05-48d7bc94c519" />
+
 <img width="331" height="355" alt="image" src="https://github.com/user-attachments/assets/cfeafede-99b0-4004-8abf-6a4933176953" />
+
 <img width="355" height="438" alt="image" src="https://github.com/user-attachments/assets/df127213-8871-490c-9122-150d23e58143" />
 
 <img width="327" height="392" alt="image" src="https://github.com/user-attachments/assets/6d77725f-eb78-4293-89d7-b475b5169ccb" />
+
 <img width="370" height="367" alt="image" src="https://github.com/user-attachments/assets/37b83f27-c41a-444d-b939-683b22a89b39" />
+
 <img width="333" height="415" alt="image" src="https://github.com/user-attachments/assets/ffb9a662-1946-453c-9987-b4bd4608c564" />
+
 <img width="350" height="358" alt="image" src="https://github.com/user-attachments/assets/fa3c12f2-d8a6-4fc5-991a-5818215805c1" />
+
 <img width="182" height="244" alt="image" src="https://github.com/user-attachments/assets/4756e59d-7e3b-4157-a0df-3844b1040e89" />
 
 # Задание 3
@@ -86,9 +98,11 @@
 
 ### Тестирование
 <img width="894" height="983" alt="image" src="https://github.com/user-attachments/assets/f26ed7d6-84a1-4f22-bced-8a7f724c11f2" />
+
 <img width="547" height="979" alt="image" src="https://github.com/user-attachments/assets/819cedcc-37e7-4b3d-b78c-251cd258d96c" />
 
 <img width="875" height="980" alt="image" src="https://github.com/user-attachments/assets/fd379615-7341-4a4b-98e9-936a08a34346" />
+
 <img width="477" height="856" alt="image" src="https://github.com/user-attachments/assets/756bda51-2b21-403a-ad6a-497f9a0476f6" />
 
 <img width="871" height="252" alt="image" src="https://github.com/user-attachments/assets/595d7eed-60f0-4c15-9472-60b36f0f8688" />
@@ -114,5 +128,7 @@
 
 ### Тестирование
 <img width="230" height="215" alt="image" src="https://github.com/user-attachments/assets/435a42a4-bd47-4424-b353-1d22ce3e10e4" />
+
 <img width="254" height="476" alt="image" src="https://github.com/user-attachments/assets/5ee248d9-f433-484e-a33d-1c9491903541" />
+
 <img width="351" height="649" alt="image" src="https://github.com/user-attachments/assets/53661bdf-8e20-4d26-a79c-4d77cb6997ae" />
