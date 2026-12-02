@@ -97,17 +97,17 @@
 4. `Query4` обращается к трем таблицам. Соединяет `db.Films` `db.Directors` и `db.Genres`. Отбирает фантастику режиссеров из США и считает средние сборы через метод `Average()`. Возвращает одно значение типа `decimal`
 
 ### Тестирование
-<img width="894" height="983" alt="image" src="https://github.com/user-attachments/assets/f26ed7d6-84a1-4f22-bced-8a7f724c11f2" />
+<img width="903" height="1010" alt="image" src="https://github.com/user-attachments/assets/bf067a2f-5609-46ed-8df3-a6f71ef944db" />
 
-<img width="547" height="979" alt="image" src="https://github.com/user-attachments/assets/819cedcc-37e7-4b3d-b78c-251cd258d96c" />
+<img width="564" height="949" alt="image" src="https://github.com/user-attachments/assets/2d98ef47-5b5f-44f0-b070-6b483a87b50c" />
 
-<img width="875" height="980" alt="image" src="https://github.com/user-attachments/assets/fd379615-7341-4a4b-98e9-936a08a34346" />
+<img width="788" height="1012" alt="image" src="https://github.com/user-attachments/assets/929d7efc-3b9e-489c-ac5e-1bad341f5b21" />
 
-<img width="477" height="856" alt="image" src="https://github.com/user-attachments/assets/756bda51-2b21-403a-ad6a-497f9a0476f6" />
+<img width="545" height="802" alt="image" src="https://github.com/user-attachments/assets/42e470ce-2023-4549-bd5d-dc8d8e9b29d4" />
 
-<img width="871" height="252" alt="image" src="https://github.com/user-attachments/assets/595d7eed-60f0-4c15-9472-60b36f0f8688" />
+<img width="743" height="246" alt="image" src="https://github.com/user-attachments/assets/6dff47fb-f03a-432f-9c7f-f2a7671fb8a3" />
 
-<img width="381" height="242" alt="image" src="https://github.com/user-attachments/assets/3c3b4f29-2778-4d6f-b79f-a61816e11b21" />
+<img width="383" height="246" alt="image" src="https://github.com/user-attachments/assets/ccae444b-4318-4530-803f-69b06b2a91aa" />
 
 # Задание 4
 
